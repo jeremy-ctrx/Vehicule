@@ -17,6 +17,7 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 | 7 | **BMW 116i F40 B38 109 ch** (La Possession, Marketplace) | 2021 / 78 000 | Essence | 16 000 € (↘ 16 900) | 16 300 – 17 200 € | ★★ | Bonne voiture, prix correct — **hors budget**, boîte et factures à vérifier |
 | 8 | **Mercedes C 220 d W205 OM654 194 ch 9G** (Saint-Joseph, Marketplace) | 12/2019 / 149 113 | Diesel | 15 500 € | 23 000 – 26 500 € | ★ | ❌ **moteur en mode dégradé**, hors budget et hors km |
 | 9 | **Audi Q5 FY 2.0 TDI 190 quattro S tronic S line** (Saint-Denis, Marketplace) | 2018 / 104 490 | Diesel | 28 900 € | 29 300 – 30 500 € | ★★ | Prix dans le marché — **près de 3× le budget**, historique boîte/AdBlue à prouver |
+| 10 | **Hyundai Tucson NX4 1.6 T-GDi HEV 230 BVA6** (Saint-Denis, Marketplace) | 07/2022 / 99 800 | Hybride essence | 19 900 € | 20 300 – 21 400 € | ★★ | Prix attractif, garantie possible jusqu'en 07/2027 — **2× le budget**, ~29 000 km/an (ex-VTC/loueur ?) |
 
 ## Détail par annonce
 
@@ -80,3 +81,13 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - Annonce très pauvre : aucune mention d'entretien, de CT ni de factures
 - Prix réel : 28 900 + 400 à 1 600 € (vidange S tronic, liquide de frein, filtres, freins) ≈ **29 300 – 30 500 €**, cohérent avec la cote locale estimée (≈ 27 000 – 32 000 € à La Réunion)
 - Négociation : viser **26 500 – 27 500 €** sans factures boîte/entretien ; 28 000 € avec carnet Audi complet
+
+### 10. Hyundai Tucson NX4 1.6 T-GDi Hybrid 230 ch BVA6 — 19 900 € ★★
+- **Fiche** : [hyundai/tucson.md](hyundai/tucson.md) · Saint-Denis, Facebook Marketplace, MEC 28/07/2022, 99 800 km, 10 CV fiscaux
+- ❌ **Hors budget** (19 900 € vs 10 000 €) ; km dans la cible (limite haute)
+- ✅ Moteur à **chaîne**, hybride non rechargeable simple, freins peu sollicités ; **garantie Hyundai 5 ans possible jusqu'au 28/07/2027** et batterie hybride 8 ans / 160 000 km **si entretien conforme** (conditions DOM à confirmer)
+- ⚠️ **~29 000 km/an** : profil taxi/VTC/location probable → garantie souvent limitée à 100 000 km dans ce cas (donc quasi échue) ; exiger carte grise (mentions), Histovec, carnet
+- ⚠️ Annonce = liste d'équipements type revendeur, aucune info entretien
+- Échéances à 100 000 km : révision 100 000 km (filtres, liquide de frein, contrôle hybride), bougies si non faites à 60 000 km, huile BVA6 (prudent), freins AV possibles
+- Prix réel : 19 900 + 400 à 1 500 € ≈ **20 300 – 21 400 €** ; cote locale estimée ≈ 22 000 – 26 000 € → prix attractif **si** l'historique est propre
+- Négociation : viser **18 500 – 19 000 €** sans carnet réseau / ex-VTC ; 19 500 € avec carnet Hyundai et garantie confirmée
