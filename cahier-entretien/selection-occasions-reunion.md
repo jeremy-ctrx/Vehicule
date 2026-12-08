@@ -54,14 +54,6 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - **Infos manquantes** : année, km, code moteur, historique tendeur/chaîne, conso d'huile
 - Coupé plaisir premium : 450-750 €/an d'entretien, à réserver si coup de cœur assumé
 
-### 8. Mercedes C 220 d (W205 restylée, OM654 194 ch, 9G-Tronic) — 15 500 € ★
-- **Fiche** : [mercedes/classe-c.md](mercedes/classe-c.md) · Langevin / Saint-Joseph, Facebook Marketplace, MEC 18/12/2019, 149 113 km, vente ou échange
-- ❌ **Hors critères** : prix > 10 000 €, km > 130 000
-- ❌ **Moteur en mode dégradé + bruit** : diagnostic MB Cotrans « calamine sous soupapes », devis **7 024,73 € TTC sous réserve de démontage** (culbuteurs, compensateurs hydrauliques, tendeur de chaîne, plaquettes AR) → correspond au défaut connu OM654 (usure culbuteurs à galet côté échappement). Risque d'arbres à cames usés en plus (+1 500 – 3 000 €)
-- ✅ Révisions Mercedes, CT favorable, pneus + batterie neufs
-- Prix réel : 15 500 + 7 000 (devis) + 0 – 3 000 (cames, aléas démontage) + ~500 (vidange 9G à 125 000 km si non faite) ≈ **23 000 – 26 500 €**, soit le prix d'une C 220 d saine équivalente à La Réunion
-- Verdict : **à fuir à ce prix**. Seule offre défendable : **10 000 – 12 000 €** pour un acheteur qui fait réparer chez un spécialiste Mercedes et assume l'aléa
-
 ### 7. BMW 116i F40 (B38 1.5 3 cyl.) — 16 000 € (↘ 16 900) ★★
 - **Fiche** : [bmw/serie-1.md](bmw/serie-1.md) · La Possession, Facebook Marketplace (particulier), 2021, 78 000 km, annoncée « état impeccable, CT à jour, rien à prévoir »
 - ❌ **Hors budget** (> 10 000 €) ; km dans la cible
@@ -70,3 +62,11 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - Échéances à 78 000 km : liquide de frein (2 ans), bougies (~60 000 km), filtres, vidange DCT si auto, freins AV bientôt
 - Prix réel : 16 000 + 300 à 1 200 € de rattrapage selon factures ≈ **16 300 – 17 200 €**, dans la cote locale estimée (≈ 16 000 – 19 000 € à La Réunion)
 - Négociation : viser **14 800 – 15 300 €** sans factures récentes (bougies/liquide de frein/vidange boîte), 15 500 € avec carnet complet
+
+### 8. Mercedes C 220 d (W205 restylée, OM654 194 ch, 9G-Tronic) — 15 500 € ★
+- **Fiche** : [mercedes/classe-c.md](mercedes/classe-c.md) · Langevin / Saint-Joseph, Facebook Marketplace, MEC 18/12/2019, 149 113 km, vente ou échange
+- ❌ **Hors critères** : prix > 10 000 €, km > 130 000
+- ❌ **Moteur en mode dégradé + bruit** : diagnostic MB Cotrans « calamine sous soupapes », devis **7 024,73 € TTC sous réserve de démontage** (culbuteurs, compensateurs hydrauliques, tendeur de chaîne, plaquettes AR) → correspond au défaut connu OM654 (usure culbuteurs à galet côté échappement). Risque d'arbres à cames usés en plus (+1 500 – 3 000 €)
+- ✅ Révisions Mercedes, CT favorable, pneus + batterie neufs
+- Prix réel : 15 500 + 7 000 (devis) + 0 – 3 000 (cames, aléas démontage) + ~500 (vidange 9G à 125 000 km si non faite) ≈ **23 000 – 26 500 €**, soit le prix d'une C 220 d saine équivalente à La Réunion
+- Verdict : **à fuir à ce prix**. Seule offre défendable : **10 000 – 12 000 €** pour un acheteur qui fait réparer chez un spécialiste Mercedes et assume l'aléa
