@@ -19,6 +19,7 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 | 9 | **Audi Q5 FY 2.0 TDI 190 quattro S tronic S line** (Saint-Denis, Marketplace) | 2018 / 104 490 | Diesel | 28 900 € | 29 300 – 30 500 € | ★★ | Prix dans le marché — **près de 3× le budget**, historique boîte/AdBlue à prouver |
 | 10 | **Hyundai Tucson NX4 1.6 T-GDi HEV 230 BVA6** (Saint-Denis, Marketplace) | 07/2022 / 99 800 | Hybride essence | 19 900 € | 20 300 – 21 400 € | ★★ | Prix attractif, garantie possible jusqu'en 07/2027 — **2× le budget**, ~29 000 km/an (ex-VTC/loueur ?) |
 | 11 | **Mercedes C 200 d W205 restylée (OM654 1.6 160 ch, 9G)** (Saint-Paul, Marketplace) | 2019 / 100 000 | Diesel | 23 000 € | 23 500 – 24 800 € (+ provision culbuteurs) | ★★ | Prix de marché, annonce minimaliste — **2,3× le budget**, factures à exiger |
+| 12 | **Jaguar E-Pace D180 2.0 Ingenium BVM6** (Saint-Pierre, Marketplace) | 2019 / 60 000 | Diesel | 17 000 € (↘ 20 000) | 17 500 – 18 700 € (+ provision chaîne) | ★★ | Prix bas pour le km — **fiabilité JLR**, chaîne/dilution d'huile, 1,7× le budget |
 
 ## Détail par annonce
 
@@ -101,3 +102,12 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - Échéances proches : **vidange 9G-Tronic à 125 000 km** (prudent : maintenant si jamais faite, 350 – 600 €), Service B, liquide de frein, freins
 - Prix réel : 23 000 + 500 à 1 800 € ≈ **23 500 – 24 800 €**, dans la cote locale estimée (≈ 21 000 – 26 000 €) ; garder une **provision 3 000 – 6 000 €** culbuteurs dans les 50 000 km à venir si aucune intervention
 - Négociation : viser **20 500 – 21 500 €** sans factures Mercedes / vidange boîte ; 22 000 € avec carnet complet
+
+### 12. Jaguar E-Pace D180 2.0 diesel BVM6 — 17 000 € (↘ 20 000) ★★
+- **Fiche** : [jaguar/e-pace.md](jaguar/e-pace.md) · Saint-Pierre, Facebook Marketplace (particulier), 2019, 60 000 km, CT OK, en ligne depuis ~1 mois
+- ❌ **Hors budget** (17 000 € vs 10 000 €) ; km dans la cible (bas)
+- ⚠️ « 180 ch + boîte manuelle » : combinaison rare (la BVM est surtout associée au D150) → **vérifier carte grise** (puissance, traction ou AWD)
+- ⚠️ Moteur **Ingenium 2.0 diesel** : chaîne côté boîte (allongement connu, chaîne renforcée en concession), **dilution d'huile/FAP**, turbo ; garantie constructeur échue ; réseau Jaguar quasi absent à La Réunion
+- Échéances à 60 000 km / 6-7 ans : révision majeure (filtres, liquide de frein, huile coupleur si AWD), filtre gazole, freins AV possibles
+- Prix réel : 17 000 + 500 à 1 700 € ≈ **17 500 – 18 700 €** ; cote locale estimée ≈ 19 000 – 24 000 € → prix bas, mais baisse de 3 000 € et 1 mois en ligne = revente difficile (et le sera aussi pour toi)
+- Négociation : viser **15 000 – 16 000 €** sans carnet Jaguar / preuve chaîne ; 16 500 € avec dossier complet
