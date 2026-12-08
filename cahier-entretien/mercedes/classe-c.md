@@ -67,6 +67,8 @@ Base : système ASSYST, alternance **Service A / Service B tous les 25 000 km ou
 ### OM654 (C 200 d / 220 d / 300 d, 2018-…)
 - Bloc alu, injection 2 500 bars, SCR AdBlue : sobre (5-6 L/100) et performant.
 - **Point faible : usure des culbuteurs à galet côté échappement** (jeu du roulement à aiguilles) et des **compensateurs hydrauliques**, parfois avec usure d'**arbre à cames**. Symptômes : tic-tac / claquement, ratés à froid, ralenti instable, voyant moteur, mode dégradé. Fréquent entre 100 000 et 180 000 km.
+- Le **C 200 d 1.6 160 ch (OM654 « q », 2018-2021)** partage la conception de la distribution : défaut moins documenté que sur le 2.0, mais à surveiller de la même façon.
+- **Repère phase** : C 200 d avant mi-2018 = 1.6 **OM626 136 ch** (moteur Renault R9M, BVM6 ou 7G-Tronic) ; après = OM654 160 ch + 9G-Tronic (volant à commandes tactiles, combiné numérique en option).
 - Réparation Mercedes : remplacement de **tous** les culbuteurs + compensateurs (± arbres à cames ± tendeur de chaîne). Ne pas rouler longtemps avec le défaut (risque de dégradation des cames).
 - Système AdBlue (pompe, capteur NOx, injecteur) : pannes possibles, 400 – 1 500 €.
 - Huile **MB 229.52** obligatoire (moteur avec FAP/SCR).

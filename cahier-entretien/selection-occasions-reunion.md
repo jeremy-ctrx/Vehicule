@@ -18,6 +18,7 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 | 8 | **Mercedes C 220 d W205 OM654 194 ch 9G** (Saint-Joseph, Marketplace) | 12/2019 / 149 113 | Diesel | 15 500 € | 23 000 – 26 500 € | ★ | ❌ **moteur en mode dégradé**, hors budget et hors km |
 | 9 | **Audi Q5 FY 2.0 TDI 190 quattro S tronic S line** (Saint-Denis, Marketplace) | 2018 / 104 490 | Diesel | 28 900 € | 29 300 – 30 500 € | ★★ | Prix dans le marché — **près de 3× le budget**, historique boîte/AdBlue à prouver |
 | 10 | **Hyundai Tucson NX4 1.6 T-GDi HEV 230 BVA6** (Saint-Denis, Marketplace) | 07/2022 / 99 800 | Hybride essence | 19 900 € | 20 300 – 21 400 € | ★★ | Prix attractif, garantie possible jusqu'en 07/2027 — **2× le budget**, ~29 000 km/an (ex-VTC/loueur ?) |
+| 11 | **Mercedes C 200 d W205 restylée (OM654 1.6 160 ch, 9G)** (Saint-Paul, Marketplace) | 2019 / 100 000 | Diesel | 23 000 € | 23 500 – 24 800 € (+ provision culbuteurs) | ★★ | Prix de marché, annonce minimaliste — **2,3× le budget**, factures à exiger |
 
 ## Détail par annonce
 
@@ -91,3 +92,12 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - Échéances à 100 000 km : révision 100 000 km (filtres, liquide de frein, contrôle hybride), bougies si non faites à 60 000 km, huile BVA6 (prudent), freins AV possibles
 - Prix réel : 19 900 + 400 à 1 500 € ≈ **20 300 – 21 400 €** ; cote locale estimée ≈ 22 000 – 26 000 € → prix attractif **si** l'historique est propre
 - Négociation : viser **18 500 – 19 000 €** sans carnet réseau / ex-VTC ; 19 500 € avec carnet Hyundai et garantie confirmée
+
+### 11. Mercedes C 200 d W205 restylée — 23 000 € ★★
+- **Fiche** : [mercedes/classe-c.md](mercedes/classe-c.md) · Saint-Paul, Facebook Marketplace (particulier), 2019, 100 000 km, « révision à jour, CT < 6 mois »
+- ❌ **Hors budget** (23 000 € vs 10 000 €) ; km dans la cible
+- Volant à commandes tactiles → **phase 2 (2018+)** : 1.6 diesel **OM654 160 ch + 9G-Tronic** (à confirmer sur carte grise : pas l'OM626 136 ch Renault)
+- ⚠️ Même famille que la C 220 d n°8 : **culbuteurs/compensateurs** à surveiller à partir de ~100 000 km (moins documenté sur le 1.6) ; AdBlue, EGR/FAP
+- Échéances proches : **vidange 9G-Tronic à 125 000 km** (prudent : maintenant si jamais faite, 350 – 600 €), Service B, liquide de frein, freins
+- Prix réel : 23 000 + 500 à 1 800 € ≈ **23 500 – 24 800 €**, dans la cote locale estimée (≈ 21 000 – 26 000 €) ; garder une **provision 3 000 – 6 000 €** culbuteurs dans les 50 000 km à venir si aucune intervention
+- Négociation : viser **20 500 – 21 500 €** sans factures Mercedes / vidange boîte ; 22 000 € avec carnet complet
