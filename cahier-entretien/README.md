@@ -30,6 +30,12 @@ Méga cahier d'entretien **par modèle, par moteur et par année** : échéances
 | Toyota | Corolla / Auris | [toyota/corolla.md](toyota/corolla.md) |
 | Volkswagen | Golf (VI, VII, VIII) | [volkswagen/golf.md](volkswagen/golf.md) |
 
+### 🚘 Berlines familiales & premium
+
+| Marque | Modèle | Fiche |
+|---|---|---|
+| Mercedes-Benz | Classe C (W204, W205, W206) | [mercedes/classe-c.md](mercedes/classe-c.md) |
+
 ### 🚙 SUV urbains & compacts
 
 | Marque | Modèle | Fiche |

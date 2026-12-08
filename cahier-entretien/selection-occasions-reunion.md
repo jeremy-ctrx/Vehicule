@@ -14,6 +14,7 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 | 4 | **MINI One D F56 1.5 D 95** (Saint-Paul, pro) | 2016 / 120 000 | Diesel | 8 990 € | ~9 500 € | ★★ | Diesel premium, coûts élevés |
 | 5 | **VW Polo 1.0 TSI 95** (CHZL) | ? | Essence | à chiffrer | à chiffrer | — | Essence fiable, infos manquantes |
 | 6 | **Audi TT 2.0 TFSI** (Marketplace) | ? / ? | Essence | 11 000 € (↘ 13 900) | à chiffrer | — | ⚠️ **hors budget** + chaîne/huile à vérifier |
+| 7 | **Mercedes C 220 d W205 OM654 194 ch 9G** (Saint-Joseph, Marketplace) | 12/2019 / 149 113 | Diesel | 15 500 € | 23 000 – 26 500 € | ★ | ❌ **moteur en mode dégradé**, hors budget et hors km |
 
 ## Détail par annonce
 
@@ -51,3 +52,11 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - ⚠️ Identifier le moteur : EA113 (courroie, 2006-2008) ou **EA888 gen2 (chaîne + tendeur fragile + conso d'huile, 2008-2014)**
 - **Infos manquantes** : année, km, code moteur, historique tendeur/chaîne, conso d'huile
 - Coupé plaisir premium : 450-750 €/an d'entretien, à réserver si coup de cœur assumé
+
+### 7. Mercedes C 220 d (W205 restylée, OM654 194 ch, 9G-Tronic) — 15 500 € ★
+- **Fiche** : [mercedes/classe-c.md](mercedes/classe-c.md) · Langevin / Saint-Joseph, Facebook Marketplace, MEC 18/12/2019, 149 113 km, vente ou échange
+- ❌ **Hors critères** : prix > 10 000 €, km > 130 000
+- ❌ **Moteur en mode dégradé + bruit** : diagnostic MB Cotrans « calamine sous soupapes », devis **7 024,73 € TTC sous réserve de démontage** (culbuteurs, compensateurs hydrauliques, tendeur de chaîne, plaquettes AR) → correspond au défaut connu OM654 (usure culbuteurs à galet côté échappement). Risque d'arbres à cames usés en plus (+1 500 – 3 000 €)
+- ✅ Révisions Mercedes, CT favorable, pneus + batterie neufs
+- Prix réel : 15 500 + 7 000 (devis) + 0 – 3 000 (cames, aléas démontage) + ~500 (vidange 9G à 125 000 km si non faite) ≈ **23 000 – 26 500 €**, soit le prix d'une C 220 d saine équivalente à La Réunion
+- Verdict : **à fuir à ce prix**. Seule offre défendable : **10 000 – 12 000 €** pour un acheteur qui fait réparer chez un spécialiste Mercedes et assume l'aléa
