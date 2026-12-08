@@ -41,6 +41,7 @@ Méga cahier d'entretien **par modèle, par moteur et par année** : échéances
 
 | Marque | Modèle | Fiche |
 |---|---|---|
+| Audi | Q5 (8R, FY, GU) | [audi/q5.md](audi/q5.md) |
 | Dacia | Duster (I, II, III) | [dacia/duster.md](dacia/duster.md) |
 | Ford | Kuga (I, II, III) | [ford/kuga.md](ford/kuga.md) |
 | Nissan | Qashqai (I, II, III) | [nissan/qashqai.md](nissan/qashqai.md) |

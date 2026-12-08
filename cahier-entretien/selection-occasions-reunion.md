@@ -16,6 +16,7 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 | 6 | **Audi TT 2.0 TFSI** (Marketplace) | ? / ? | Essence | 11 000 € (↘ 13 900) | à chiffrer | — | ⚠️ **hors budget** + chaîne/huile à vérifier |
 | 7 | **BMW 116i F40 B38 109 ch** (La Possession, Marketplace) | 2021 / 78 000 | Essence | 16 000 € (↘ 16 900) | 16 300 – 17 200 € | ★★ | Bonne voiture, prix correct — **hors budget**, boîte et factures à vérifier |
 | 8 | **Mercedes C 220 d W205 OM654 194 ch 9G** (Saint-Joseph, Marketplace) | 12/2019 / 149 113 | Diesel | 15 500 € | 23 000 – 26 500 € | ★ | ❌ **moteur en mode dégradé**, hors budget et hors km |
+| 9 | **Audi Q5 FY 2.0 TDI 190 quattro S tronic S line** (Saint-Denis, Marketplace) | 2018 / 104 490 | Diesel | 28 900 € | 29 300 – 30 500 € | ★★ | Prix dans le marché — **près de 3× le budget**, historique boîte/AdBlue à prouver |
 
 ## Détail par annonce
 
@@ -70,3 +71,12 @@ Suivi des annonces analysées avec le [cahier d'entretien](README.md) et le [gui
 - ✅ Révisions Mercedes, CT favorable, pneus + batterie neufs
 - Prix réel : 15 500 + 7 000 (devis) + 0 – 3 000 (cames, aléas démontage) + ~500 (vidange 9G à 125 000 km si non faite) ≈ **23 000 – 26 500 €**, soit le prix d'une C 220 d saine équivalente à La Réunion
 - Verdict : **à fuir à ce prix**. Seule offre défendable : **10 000 – 12 000 €** pour un acheteur qui fait réparer chez un spécialiste Mercedes et assume l'aléa
+
+### 9. Audi Q5 FY 2.0 TDI 190 quattro S tronic S line — 28 900 € ★★
+- **Fiche** : [audi/q5.md](audi/q5.md) · Saint-Denis, Facebook Marketplace (particulier), 2018, 104 490 km, BVA
+- ❌ **Très au-dessus du budget** (28 900 € vs 10 000 €) ; km dans la cible
+- Moteur EA288 à **courroie** (Audi 210 000 km ; prudent 150 000 km / 10 ans → à prévoir vers 2028) ; boîte **S tronic 7 DL382** (vidange 60 000 km à prouver) ; quattro ultra
+- Points à vérifier : système AdBlue, EGR/FAP (usage du vendeur), rappels logiciels par VIN, MMI/caméra, pneus 19-20" (coûteux)
+- Annonce très pauvre : aucune mention d'entretien, de CT ni de factures
+- Prix réel : 28 900 + 400 à 1 600 € (vidange S tronic, liquide de frein, filtres, freins) ≈ **29 300 – 30 500 €**, cohérent avec la cote locale estimée (≈ 27 000 – 32 000 € à La Réunion)
+- Négociation : viser **26 500 – 27 500 €** sans factures boîte/entretien ; 28 000 € avec carnet Audi complet
