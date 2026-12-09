@@ -71,6 +71,10 @@ Les annonces analysées à La Réunion sont suivies et classées dans [**selecti
 
 Le skill **`/occasion-reunion`** (dans `.claude/skills/occasion-reunion/`) recherche des occasions à **La Réunion** sur Leboncoin / Facebook Marketplace (max 10 000 €, 50 000 – 130 000 km), croise chaque annonce avec les fiches de ce cahier (échéances dues, points faibles, budget de rattrapage), calcule le **prix réel** et classe les bonnes affaires. On peut aussi lui coller une annonce (texte ou capture) pour analyse directe.
 
+## 🗄️ Base de connaissances SQLite
+
+Tout le cahier est aussi disponible en base **SQLite** : [`data/cahier-entretien.db`](../data/cahier-entretien.db) — modèles, motorisations, plans d'entretien, points faibles, budgets, annonces, tarifs, recherche plein texte. Documentation et exemples : [data/README.md](../data/README.md).
+
 ## 🔎 Comment lire une fiche
 
 Chaque fiche contient :
